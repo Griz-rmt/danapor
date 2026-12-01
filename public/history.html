@@ -1,13 +1,15 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Danapor — Histori Transaksi</title>
-  <link rel="icon" type="image/png" href="favicon.png">
+  <link rel="icon" type="image/png" href="images/favicon.png">
   <meta name="description" content="Riwayat seluruh transaksi keuangan Anda.">
   <link rel="stylesheet" href="/css/style.css">
 </head>
+
 <body>
   <!-- Header -->
   <header class="app-header">
@@ -17,15 +19,18 @@
     </div>
     <nav class="nav-links">
       <a href="/dashboard" class="nav-link">
-        <span class="material-symbols-outlined" style="font-size:1.1rem;vertical-align:-2px;margin-right:4px;">grid_view</span>
+        <span class="material-symbols-outlined"
+          style="font-size:1.1rem;vertical-align:-2px;margin-right:4px;">grid_view</span>
         Beranda
       </a>
       <a href="/history" class="nav-link active">
-        <span class="material-symbols-outlined" style="font-size:1.1rem;vertical-align:-2px;margin-right:4px;">list_alt</span>
+        <span class="material-symbols-outlined"
+          style="font-size:1.1rem;vertical-align:-2px;margin-right:4px;">list_alt</span>
         Histori
       </a>
       <a href="/add" class="nav-link">
-        <span class="material-symbols-outlined" style="font-size:1.1rem;vertical-align:-2px;margin-right:4px;">add_circle</span>
+        <span class="material-symbols-outlined"
+          style="font-size:1.1rem;vertical-align:-2px;margin-right:4px;">add_circle</span>
         Tambah
       </a>
     </nav>
@@ -49,7 +54,7 @@
   <!-- Main Content -->
   <main class="main-content">
     <div class="container container-history" style="max-width: 900px;">
-      
+
       <!-- Page Header -->
       <div class="page-header animate-fade-in" style="margin-bottom: 2rem;">
         <h2 style="font-size: 2rem; font-weight: 800;">Histori Transaksi</h2>
@@ -57,16 +62,22 @@
       </div>
 
       <!-- Filter Controls -->
-      <div class="filter-controls" style="margin-bottom: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: flex-end; align-items: center;">
+      <div class="filter-controls"
+        style="margin-bottom: 1.25rem; display: flex; flex-wrap: wrap; gap: 0.75rem; justify-content: flex-end; align-items: center;">
         <div class="filter-group" style="display: flex; align-items: center; gap: 0.5rem;">
-          <label for="date-filter" style="font-size: 0.85rem; color: var(--text-muted); white-space: nowrap;">Tanggal:</label>
-          <input type="date" id="date-filter" class="input" style="width: auto; padding: 0.4rem 0.75rem; border-radius: var(--radius-md); font-size: 0.85rem;">
+          <label for="date-filter"
+            style="font-size: 0.85rem; color: var(--text-muted); white-space: nowrap;">Tanggal:</label>
+          <input type="date" id="date-filter" class="input"
+            style="width: auto; padding: 0.4rem 0.75rem; border-radius: var(--radius-md); font-size: 0.85rem;">
         </div>
         <div class="filter-group" style="display: flex; align-items: center; gap: 0.5rem;">
-          <label for="month-filter" style="font-size: 0.85rem; color: var(--text-muted); white-space: nowrap;">Bulan:</label>
-          <input type="month" id="month-filter" class="input" style="width: auto; padding: 0.4rem 0.75rem; border-radius: var(--radius-md); font-size: 0.85rem;">
+          <label for="month-filter"
+            style="font-size: 0.85rem; color: var(--text-muted); white-space: nowrap;">Bulan:</label>
+          <input type="month" id="month-filter" class="input"
+            style="width: auto; padding: 0.4rem 0.75rem; border-radius: var(--radius-md); font-size: 0.85rem;">
         </div>
-        <select id="sort-select" class="input" style="width: auto; padding: 0.5rem 2.5rem 0.5rem 1rem; border-radius: var(--radius-md); font-size: 0.85rem; background-position: right 0.75rem center;">
+        <select id="sort-select" class="input"
+          style="width: auto; padding: 0.5rem 2.5rem 0.5rem 1rem; border-radius: var(--radius-md); font-size: 0.85rem; background-position: right 0.75rem center;">
           <option value="newest">Paling Baru</option>
           <option value="oldest">Paling Lama</option>
           <option value="highest">Terbesar</option>
@@ -116,4 +127,5 @@
 
   <script src="/js/history.js"></script>
 </body>
+
 </html>
